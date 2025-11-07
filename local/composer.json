@@ -1,0 +1,10 @@
+{
+  "autoload": {
+    "psr-4": {
+      "Firm\\": "classes"
+    }
+  },
+  "require": {
+    "php": "^8.1"
+  }
+}

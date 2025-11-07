@@ -1,0 +1,129 @@
+# Системные файлы и IDE / редакторы
+.idea/
+.vscode/
+.vscode-test/
+.DS_Store
+._.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Файлы конфигурации системы и веб-сервера
+**/.htsecure
+**/.httpauth-disable
+**/sitemap*.xml
+
+# Разрешаем отслеживать файлы .htaccess и robots.txt в корне
+!/.htaccess
+!/robots.txt
+
+# Загруженные файлы пользователей (НЕ нужны в Git)
+
+upload/
+cgi-bin/
+awstats/
+webstat/
+logs/
+timthumb_cache/
+
+# Файлы Битрикс
+/bitrix/
+
+# PHP и JSON файлы, которые не нужны в репозитории
+*.php~
+*.json.example
+
+# Временные и резервные файлы
+*.old
+*.bak
+*.tmp
+*.swp
+*.lock
+*.pid
+*.seed
+
+# Логи и дампы БД
+*.log
+*.sql
+
+# Файлы, которые могут быть сгенерированы (лишний мусор)
+*.csv
+*.xls
+*.xlsx
+*.rtf
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.sketch
+*.psd
+*.psb
+*.txt
+*.gpg
+
+#Файлы сертификатов
+*.pem
+*.crt
+*.cert
+*.pfx
+
+# Файлы архивов и больших вложений (НЕ нужны в Git)
+*.zip
+*.rar
+*.tar
+*.tar.gz
+*.gz
+*.tgz
+*.enc
+*.bak
+*.old
+
+# Медиафайлы (НЕ нужны в Git)
+*.mp3
+*.mp4
+*.webm
+*.mov
+*.MOV
+*.wav
+*.flv
+*.avi
+*.mkv
+
+# Node.js, Composer, Yarn, PHPMyAdmin, Отладочные и кэш-файлы инструментов разработки
+node_modules/
+bower_components/
+.jspm_packages/
+phpMyAdmin-*/
+vendor/
+composer.phar
+.composer/
+.env.*
+.grunt
+.npm
+.eslintcache
+.stylelintcache
+.parcel-cache
+.next
+.nuxt
+dist/
+.cache/
+
+# PHPUnit
+.phpunit.result.cache
+tests/output/
+coverage/
+
+# Статический анализ
+.php-cs-fixer.cache
+.phpstan/cache/
+
+# Symfony/Laravel кеши (если используешь)
+var/cache/
+bootstrap/cache/
+storage/framework/
+
+# ОСТАВЛЯЕМ composer.json и composer.lock
+!composer.json
+!composer.lock
+!local/report_templates/exampleBooks.xlsx
+!local/report_templates/exampleOrderingBooks.xlsx
