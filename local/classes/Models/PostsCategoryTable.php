@@ -1,8 +1,6 @@
 <?php
 namespace Firm\Models;
 use Bitrix\Main\Entity;
-use Bitrix\Main\ORM\Fields\Relations\Reference;
-use Bitrix\Main\UserTable;
 
 class PostsCategoryTable extends Entity\DataManager
 {

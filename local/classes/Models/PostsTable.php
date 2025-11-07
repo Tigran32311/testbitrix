@@ -1,7 +1,6 @@
 <?php
 namespace Firm\Models;
 use Bitrix\Main\Entity;
-use Bitrix\Main\ORM\Fields\Relations\ManyToMany;
 use Bitrix\Main\ORM\Fields\Relations\OneToMany;
 
 class PostsTable extends Entity\DataManager

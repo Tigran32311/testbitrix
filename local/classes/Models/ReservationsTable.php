@@ -1,10 +1,7 @@
 <?php
 namespace Firm\Models;
 use Bitrix\Main\Entity;
-use Bitrix\Main\ORM\Fields\Relations\Reference;
-use Bitrix\Main\UserField\Types\EnumType;
 use Bitrix\Main\UserTable;
-use Webizi\Helpers\EnumHelper;
 
 class ReservationsTable extends Entity\DataManager
 {
